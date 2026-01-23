@@ -1,7 +1,9 @@
 public class Task {
+    private String title;
     private String description;
     private String status;
-    public Task(String description,String status){
+    public Task(String title,String description,String status){
+        this.title=title;
         this.description=description;
         this.status=status;
     }
@@ -21,5 +23,13 @@ public class Task {
 
     public void setStatus(String status) {
         this.status = status;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
     }
 }
