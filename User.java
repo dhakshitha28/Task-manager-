@@ -1,6 +1,6 @@
-public class User {
+public class User implements UserInterface {
     private String userName;
-    private Task[] tasks = new Task[10];
+    private TaskInterface[] tasks = new TaskInterface[10];
 
     public User(String userName) {
         this.userName = userName;
@@ -10,11 +10,7 @@ public class User {
         return userName;
     }
 
-    public Task[] getTasks() {
+    public TaskInterface[] getTasks() {
         return tasks;
-    }
-
-    public void setTasks(Task[] tasks) {
-        this.tasks = tasks;
     }
 }

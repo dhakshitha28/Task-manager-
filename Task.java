@@ -1,4 +1,4 @@
-public class Task {
+public class Task implements TaskInterface {
     private String title;
     private String description;
     private String status;
@@ -7,8 +7,6 @@ public class Task {
         this.description=description;
         this.status=status;
     }
-
-
     public String getDescription() {
         return description;
     }
